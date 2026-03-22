@@ -177,7 +177,7 @@ function handleGreet() {
     
     if (name) {
         // Update greeting text
-        greetingDisplay.textContent = `Hello ${name}!`;
+        greetingDisplay.textContent = `Welcome ${name}!`;
         
         // Trigger random animation
         triggerRandomAnimation();

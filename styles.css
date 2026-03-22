@@ -10,7 +10,7 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #87CEEB 0%, #B0E0E6 100%);
     overflow: hidden;
     position: relative;
 }
@@ -66,8 +66,8 @@ body {
 }
 
 .input-field:focus {
-    border-color: #667eea;
-    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    border-color: #87CEEB;
+    box-shadow: 0 0 0 3px rgba(135, 206, 235, 0.1);
 }
 
 .input-field::placeholder {
@@ -80,17 +80,17 @@ body {
     font-size: 1.1rem;
     font-weight: 600;
     color: white;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #87CEEB 0%, #4A90E2 100%);
     border: none;
     border-radius: 10px;
     cursor: pointer;
     transition: all 0.3s ease;
-    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+    box-shadow: 0 4px 15px rgba(135, 206, 235, 0.4);
 }
 
 .greet-button:hover {
     transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+    box-shadow: 0 6px 20px rgba(135, 206, 235, 0.6);
 }
 
 .greet-button:active {
@@ -101,7 +101,7 @@ body {
     margin-top: 2rem;
     font-size: 2rem;
     font-weight: 700;
-    color: #667eea;
+    color: #4A90E2;
     min-height: 3rem;
     display: flex;
     align-items: center;
