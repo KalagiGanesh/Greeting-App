@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greeting App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1 class="title">Enter Your Name</h1>
+            <input 
+                type="text" 
+                id="nameInput" 
+                class="input-field" 
+                placeholder="Type your name here"
+                autocomplete="off"
+            >
+            <button id="greetBtn" class="greet-button">Greet</button>
+            <div id="greeting" class="greeting-text"></div>
+        </div>
+    </div>
+    
+    <!-- Animation Container -->
+    <div id="animation-container" class="animation-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
